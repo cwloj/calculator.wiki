@@ -1,0 +1,1 @@
+[![Build Status](https://dev.azure.com/tsmccwloj/az_pipeline/_apis/build/status/cwloj.calculator?branchName=master)](https://dev.azure.com/tsmccwloj/az_pipeline/_build/latest?definitionId=7&branchName=master)
